@@ -17,7 +17,7 @@ from States import balance_state
 from middleware.check_birthday import BirthdayMiddleware
 
 
-bot = Bot('8235584580:AAEgyG1hCmdn7j55kHD2o4kffe8UQ6FuKjc', default=DefaultBotProperties(parse_mode='HTML'))
+bot = Bot('API TOKEN', default=DefaultBotProperties(parse_mode='HTML'))
 dp = Dispatcher()
 
 @dp.pre_checkout_query()
